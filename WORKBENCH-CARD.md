@@ -6,7 +6,7 @@
 - Дата: 30.12.2026
 - Автор: Козодой О. Д., група ПЗПІ-23-2, e-mail olesia.kozodoi@nure.ua
 - Ліцензія: MIT
-- Посилання на архів: [посилання на Google Диску, додати після завантаження]
+- Посилання на архів: https://drive.google.com/file/d/1bwr62tR5bZG2HdVbh7JsR14TuWQrj3IZ/view?usp=drive_link
 
 ## 2. Призначення
 - Етап ЖЦ ПЗ: 4, конструювання
