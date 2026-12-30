@@ -1,0 +1,9 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+chroma_data*/
+workbench.db
+demo_data/
+.adk/
